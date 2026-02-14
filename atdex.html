@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day</title>
+    <style>
+        body {
+            background-color: #ffe6e6;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            overflow: hidden;
+        }
+        h1 {
+            color: #ff3366;
+            font-size: 50px;
+            margin-bottom: 0;
+        }
+        p {
+            font-size: 24px;
+            color: #cc0033;
+        }
+        .heart {
+            color: #ff0000;
+            font-size: 100px;
+            animation: beat 1s infinite;
+            margin-bottom: 20px;
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff3366;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #cc0033;
+        }
+
+        /* Floating hearts */
+        .floating-heart {
+            position: absolute;
+            font-size: 20px;
+            color: #ff6666;
+            animation: floatUp 6s linear infinite;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-50vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine's Day!</h1>
+    <p>Wishing you love, happiness, and sweet moments today and always.</p>
+    <p>From Prince 💌</p>
+    <a href="https://www.example.com" target="_blank">Visit My Website</a>
+
+    <!-- Floating hearts -->
+    <div class="floating-heart" style="left:10%;">💖</div>
+    <div class="floating-heart" style="left:30%; animation-delay: 1s;">💘</div>
+    <div class="floating-heart" style="left:50%; animation-delay: 2s;">💝</div>
+    <div class="floating-heart" style="left:70%; animation-delay: 3s;">❤️</div>
+    <div class="floating-heart" style="left:90%; animation-delay: 4s;">💗</div>
+</body>
+</html>
